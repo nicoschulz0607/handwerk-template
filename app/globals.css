@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand: #1e4d8c;
+  --color-brand-mid: #2d6abf;
+  --color-brand-dim: rgba(30, 77, 140, 0.1);
+  --color-accent: #e07b2a;
+
+  /* Backgrounds */
+  --color-offwhite: #f8f6f3;
+  --color-warm: #f1ede7;
+  --color-card: #ffffff;
+  --color-navy: #0f1f3d;
+
+  /* Text */
+  --color-ink: #1a1714;
+  --color-muted: #4a4845;
+
+  /* Font */
+  --font-sans: var(--font-dm-sans), "Helvetica Neue", Arial, sans-serif;
+}
+
+:root {
+  --brand-blue: #1e4d8c;
+  --brand-blue-mid: #2d6abf;
+  --brand-orange: #e07b2a;
+  --bg-offwhite: #f8f6f3;
+  --bg-warm: #f1ede7;
+  --bg-card: #ffffff;
+  --bg-deep: #0f1f3d;
+  --text-primary: #1a1714;
+  --text-secondary: #4a4845;
+  --text-dim: rgba(26, 23, 20, 0.45);
+  --shadow-card: rgba(26, 23, 20, 0.02) 0px 0px 0px 1px,
+    rgba(26, 23, 20, 0.04) 0px 2px 6px, rgba(26, 23, 20, 0.06) 0px 4px 16px;
+  --shadow-card-hover: rgba(26, 23, 20, 0.04) 0px 0px 0px 1px,
+    rgba(26, 23, 20, 0.08) 0px 4px 12px, rgba(26, 23, 20, 0.12) 0px 8px 28px;
+  --shadow-review: rgba(26, 23, 20, 0.04) 0px 2px 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-dm-sans), "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg-offwhite);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* Section spacing utility */
+.section-pad {
+  padding-inline: clamp(1.5rem, 7vw, 8rem);
+  padding-block: clamp(5rem, 10vw, 10rem);
+}
+
+/* Overline label utility */
+.overline {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brand-blue);
+}
